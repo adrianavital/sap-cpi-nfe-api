@@ -94,6 +94,8 @@ groovy -cp build test/RodarTestes.groovy
 - [Passo a passo do iFlow base](docs/passo-a-passo-iflow.md)
 - [Evoluções e melhorias](docs/evolucoes.md)
 - [Prints do tenant](docs/img)
+- [Integração OData com SuccessFactors](integracoes-sap/successfactors-odata/README.md)
+- [Integração SOAP via WSDL](integracoes-sap/calculadora-soap/README.md)
 
 ## Próximo passo
 
